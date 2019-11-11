@@ -2,6 +2,15 @@
 
 https://aweary.dev/fault-tolerance-react/
 
+## React
+
+### Error boundaries
+
+Errors in a React component by default bubble up until the entire app crashes but React v16 introduced [error boundaries](https://reactjs.org/docs/error-boundaries.html) to allow more graceful handling.
+
+* https://github.com/jchiatt/react-chaos
+* https://github.com/bvaughn/react-error-boundary
+
 ## Testing approaches
 
 ### Unit
