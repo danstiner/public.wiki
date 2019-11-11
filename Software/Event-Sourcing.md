@@ -34,7 +34,7 @@ Cons:
 
 ### Books
 - Tangential, but covers various messaging patterns and helps provide context: https://www.amazon.com/Enterprise-Integration-Patterns-Designing-Deploying/dp/0321200683
-- Tangential, but DDD naturally leads to having domain events and event sourcing: https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215
+- Domain Driven Design often fits well together with event sourcing: https://www.amazon.com/Domain-Driven-Design-Tackling-Complexity-Software/dp/0321125215
 
 ### Talks
 - Greg Young - A Decade of DDD, CQRS, Event Sourcing - https://www.youtube.com/watch?v=LDW0QWie21s
