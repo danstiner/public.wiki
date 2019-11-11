@@ -6,7 +6,7 @@
 Pros:
 - it is a perfect audit log
 - can atomically update the state of a domain object accross services without 2PC
-- can reverse dependencies between services (like any event-driven architecture)
+- can invert dependencies between services (like any event-driven architecture)
 - new code can be tested by replaying the event log
 
 Cons:
